@@ -73,4 +73,4 @@ y = np.array([
     [1]
 ])
 nn.train(input_data=X, target_output=y, epochs=1000)
-print("Prediction for input [1, 1]:", nn.predict(np.array([1, 1,1])))
+print("Prediction for input [1, 1,1]:", nn.predict(np.array([1, 1,1])))
